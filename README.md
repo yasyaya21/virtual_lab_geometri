@@ -1,1 +1,0 @@
-# virtual_lab_geometri
